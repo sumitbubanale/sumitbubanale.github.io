@@ -1,0 +1,858 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sumit B. Bubanale — PhD Research Scholar | Heterogeneous Catalysis</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --surface-alt: #f1f5f9;
+      --text: #0f172a;
+      --text-muted: #475569;
+      --border: #e2e8f0;
+      --accent: #0f4c5c;
+      --accent-light: #e6f2f5;
+      --accent-hover: #0a3642;
+      --badge-bg: #eef2ff;
+      --badge-text: #1e3a8a;
+      --shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      font-size: 16px;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    /* Navigation */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-container {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 0.85rem 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--text);
+      letter-spacing: -0.01em;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 1.25rem;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    nav a {
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--text-muted);
+      transition: color 0.15s ease;
+    }
+
+    nav a:hover {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .btn-print {
+      background: var(--accent);
+      color: #fff;
+      border: none;
+      padding: 0.45rem 0.9rem;
+      border-radius: 6px;
+      font-size: 0.85rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background 0.15s ease;
+    }
+
+    .btn-print:hover {
+      background: var(--accent-hover);
+    }
+
+    /* Main Layout */
+    main {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 2.5rem 1.5rem 4rem;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2.25rem;
+      box-shadow: var(--shadow);
+      margin-bottom: 2.5rem;
+    }
+
+    .hero-tag {
+      display: inline-block;
+      background: var(--accent-light);
+      color: var(--accent);
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 0.25rem 0.7rem;
+      border-radius: 999px;
+      margin-bottom: 0.75rem;
+      letter-spacing: 0.02em;
+    }
+
+    .hero h1 {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: 2.4rem;
+      font-weight: 700;
+      line-height: 1.2;
+      color: var(--text);
+      margin-bottom: 0.5rem;
+    }
+
+    .hero-subtitle {
+      font-size: 1.08rem;
+      font-weight: 500;
+      color: var(--accent);
+      margin-bottom: 1rem;
+    }
+
+    .affiliations {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .affiliations p {
+      margin-bottom: 0.25rem;
+    }
+
+    .contact-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+      margin-top: 1.25rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.42rem 0.85rem;
+      border-radius: 6px;
+      font-size: 0.88rem;
+      font-weight: 500;
+      background: var(--surface-alt);
+      color: var(--text);
+      border: 1px solid var(--border);
+      transition: all 0.15s ease;
+    }
+
+    .chip:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      text-decoration: none;
+      background: var(--accent-light);
+    }
+
+    /* Sections */
+    section {
+      margin-bottom: 2.75rem;
+      scroll-margin-top: 5rem;
+    }
+
+    .section-title {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: 1.65rem;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 1.1rem;
+      padding-bottom: 0.45rem;
+      border-bottom: 2px solid var(--accent);
+      display: inline-block;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.5rem;
+      box-shadow: var(--shadow);
+      margin-bottom: 1rem;
+    }
+
+    /* Research Interests Grid */
+    .interests-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 0.75rem;
+      margin-top: 1.25rem;
+    }
+
+    .interest-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent);
+      padding: 0.75rem 1rem;
+      border-radius: 6px;
+      font-size: 0.92rem;
+      font-weight: 500;
+    }
+
+    /* Timeline / Experience & Education */
+    .item-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 0.35rem;
+    }
+
+    .item-title {
+      font-size: 1.08rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .item-date {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--accent);
+      background: var(--accent-light);
+      padding: 0.15rem 0.6rem;
+      border-radius: 999px;
+    }
+
+    .item-org {
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: var(--text-muted);
+      margin-bottom: 0.6rem;
+    }
+
+    .card ul {
+      padding-left: 1.25rem;
+      color: var(--text);
+      font-size: 0.95rem;
+    }
+
+    .card li {
+      margin-bottom: 0.35rem;
+    }
+
+    /* Technical Skills */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 1rem;
+    }
+
+    .skill-group h3 {
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 0.6rem;
+    }
+
+    .tag-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+    }
+
+    .skill-tag {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      padding: 0.3rem 0.65rem;
+      border-radius: 6px;
+      font-size: 0.86rem;
+      color: var(--text);
+    }
+
+    /* Publications Filter & Cards */
+    .pub-controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-bottom: 1.25rem;
+      align-items: center;
+    }
+
+    .pub-search {
+      flex: 1;
+      min-width: 220px;
+      padding: 0.55rem 0.85rem;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      font-size: 0.92rem;
+      font-family: inherit;
+    }
+
+    .pub-search:focus {
+      outline: none;
+      border-color: var(--accent);
+    }
+
+    .filter-btns {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+    }
+
+    .filter-btn {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 0.45rem 0.8rem;
+      border-radius: 6px;
+      font-size: 0.85rem;
+      font-weight: 500;
+      cursor: pointer;
+      color: var(--text-muted);
+    }
+
+    .filter-btn.active,
+    .filter-btn:hover {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+
+    .pub-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.25rem 1.4rem;
+      margin-bottom: 0.9rem;
+      box-shadow: var(--shadow);
+    }
+
+    .pub-meta {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+      margin-bottom: 0.4rem;
+    }
+
+    .pub-num {
+      font-weight: 700;
+      font-size: 0.85rem;
+      color: var(--accent);
+    }
+
+    .pub-year {
+      background: var(--badge-bg);
+      color: var(--badge-text);
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 0.15rem 0.55rem;
+      border-radius: 4px;
+    }
+
+    .pub-journal {
+      font-style: italic;
+      font-weight: 600;
+      font-size: 0.92rem;
+      color: var(--text);
+    }
+
+    .pub-title {
+      font-size: 1.02rem;
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 0.35rem;
+    }
+
+    .pub-authors {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-bottom: 0.75rem;
+    }
+
+    .pub-authors strong {
+      color: var(--text);
+      text-decoration: underline;
+      text-decoration-color: var(--accent);
+    }
+
+    .pub-actions {
+      display: flex;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+
+    .btn-small {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 0.3rem 0.65rem;
+      border-radius: 5px;
+      font-size: 0.8rem;
+      font-weight: 500;
+      cursor: pointer;
+    }
+
+    .btn-small:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    /* References Grid */
+    .ref-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      color: var(--text-muted);
+      font-size: 0.88rem;
+      border-top: 1px solid var(--border);
+      background: var(--surface);
+    }
+
+    @media print {
+      header, .pub-controls, .pub-actions, .btn-print {
+        display: none !important;
+      }
+      body {
+        background: #fff;
+        font-size: 11pt;
+      }
+      .hero, .card, .pub-card {
+        box-shadow: none;
+        border: 1px solid #cbd5e1;
+        break-inside: avoid;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .hero h1 {
+        font-size: 1.85rem;
+      }
+      .hero {
+        padding: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="nav-container">
+      <div class="brand">Sumit B. Bubanale</div>
+      <nav>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#publications">Publications</a></li>
+          <li><a href="#conferences">Conferences</a></li>
+          <li><a href="#references">References</a></li>
+          <li><button class="btn-print" onclick="window.print()">Print / Save PDF</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <div class="hero">
+      <span class="hero-tag">PhD Research Scholar</span>
+      <h1>Sumit B. Bubanale</h1>
+      <div class="hero-subtitle">Heterogeneous Catalysis | Biomass Valorization | Sustainable Chemistry</div>
+      <div class="affiliations">
+        <p><strong>Doctoral Registration:</strong> Manipal Academy of Higher Education (MAHE), Manipal, Karnataka, India</p>
+        <p><strong>Research Affiliation:</strong> Poornaprajna Institute of Scientific Research (PPISR), Bengaluru, Karnataka, India</p>
+      </div>
+      <div class="contact-bar">
+        <a class="chip" href="mailto:sumitbubanale@gmail.com">sumitbubanale@gmail.com</a>
+        <a class="chip" href="mailto:sumitb@ppisr.res.in">sumitb@ppisr.res.in</a>
+        <a class="chip" href="tel:+919742997133">+91 97429 97133</a>
+        <a class="chip" href="https://scholar.google.com/citations?user=BtBxg88AAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>
+        <a class="chip" href="https://orcid.org/0009-0000-2058-2552" target="_blank" rel="noopener">ORCID</a>
+        <a class="chip" href="https://www.linkedin.com/in/sumit-b-bubanale-3551a8321/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+
+    <!-- About & Research Interests -->
+    <section id="about">
+      <h2 class="section-title">Professional Profile &amp; Research Interests</h2>
+      <div class="card">
+        <p>
+          PhD research scholar at Manipal Academy of Higher Education (MAHE), Manipal, working on metal-functionalized porous hybrid materials for the upgrading of biomass-derived chemicals into value-added products at Poornaprajna Institute of Scientific Research (PPISR), Bengaluru. Research experience spans catalytic reaction studies, catalyst characterization, and product analysis using GC, HPLC, XRD, BET, TPD, and FTIR. Academic and project experience includes an institutional research fellowship, a one-year project fellowship on an industry-sponsored project with Sulzer, and collaborative research with the Indian Institute of Science (IISc), Bengaluru, on liquid organic hydrogen carriers (LOHCs) for hydrogen storage and CO<sub>2</sub> utilization.
+        </p>
+      </div>
+      <div class="interests-grid">
+        <div class="interest-item">Metal-functionalized porous hybrid materials</div>
+        <div class="interest-item">Biomass valorization &amp; catalytic upgrading of renewable feedstocks</div>
+        <div class="interest-item">Heterogeneous catalysis &amp; catalyst development</div>
+        <div class="interest-item">MOF-derived catalysts &amp; functional porous materials</div>
+        <div class="interest-item">Selective oxidation of biomass-derived platform chemicals</div>
+        <div class="interest-item">Liquid organic hydrogen carriers (LOHCs) for hydrogen storage</div>
+        <div class="interest-item">CO<sub>2</sub> utilization &amp; sustainable chemical transformations</div>
+        <div class="interest-item">Catalyst characterization &amp; structure–activity relationships</div>
+      </div>
+    </section>
+
+    <!-- Experience & Education -->
+    <section id="experience">
+      <h2 class="section-title">Research Experience &amp; Education</h2>
+
+      <div class="card">
+        <div class="item-header">
+          <div class="item-title">PhD Research Scholar</div>
+          <span class="item-date">July 2024 – Present</span>
+        </div>
+        <div class="item-org">Manipal Academy of Higher Education (MAHE) / Poornaprajna Institute of Scientific Research (PPISR)</div>
+        <ul>
+          <li>Investigating metal-functionalized porous hybrid materials for catalytic upgrading of biomass-derived platform chemicals.</li>
+          <li>Studying heterogeneous catalysts for selective chemical transformations and value-added product synthesis.</li>
+          <li>Characterizing catalytic materials using XRD, FTIR, BET surface area analysis, and TPD.</li>
+          <li>Analyzing catalytic reaction products using GC and HPLC, and conducting experiments in high-pressure autoclave reactors.</li>
+          <li>Investigating relationships between catalyst structure, surface properties, and catalytic performance.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <div class="item-header">
+          <div class="item-title">Project Fellow — Industry-Sponsored Research Project (Sulzer)</div>
+          <span class="item-date">01 February 2026 – 31 January 2027</span>
+        </div>
+        <div class="item-org">Poornaprajna Institute of Scientific Research (PPISR), Bengaluru</div>
+        <ul>
+          <li>One-year project fellowship supporting industry-sponsored catalytic process development in collaboration with Sulzer.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <div class="item-header">
+          <div class="item-title">Collaborative Research — LOHCs &amp; CO<sub>2</sub> Utilization</div>
+          <span class="item-date">Ongoing Collaboration</span>
+        </div>
+        <div class="item-org">In collaboration with the Indian Institute of Science (IISc), Bengaluru</div>
+        <ul>
+          <li>Contributed to collaborative research on <em>A Dual-Function Pt/Al<sub>2</sub>O<sub>3</sub> Catalyst for Practical Hydrogen Storage in the Methylcyclohexane/Toluene System</em>.</li>
+          <li>Participated in group research related to CO<sub>2</sub> utilization and sustainable chemical processes.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <div class="item-header">
+          <div class="item-title">Doctor of Philosophy (PhD) — Chemistry</div>
+          <span class="item-date">July 2024 – Present</span>
+        </div>
+        <div class="item-org">Manipal Academy of Higher Education (MAHE), Manipal | Research Center: PPISR, Bengaluru</div>
+        <p style="font-size:0.94rem;"><strong>Research Topic:</strong> Metal-Functionalized Porous Hybrid Materials for Upgrading of Biomass-Derived Chemicals to Value-Added Products.</p>
+      </div>
+
+      <div class="card">
+        <div class="item-header">
+          <div class="item-title">Master of Science (M.Sc.) in Chemistry</div>
+          <span class="item-date">December 2021 – November 2023</span>
+        </div>
+        <div class="item-org">Rani Channamma University, Belagavi, Karnataka, India</div>
+        <p style="font-size:0.94rem;"><strong>Score:</strong> 70.75%</p>
+      </div>
+    </section>
+
+    <!-- Technical Skills -->
+    <section id="skills">
+      <h2 class="section-title">Technical Skills</h2>
+      <div class="skills-grid">
+        <div class="card skill-group">
+          <h3>Materials Characterization</h3>
+          <div class="tag-list">
+            <span class="skill-tag">X-ray diffraction (XRD)</span>
+            <span class="skill-tag">FTIR spectroscopy</span>
+            <span class="skill-tag">BET surface area &amp; porosity</span>
+            <span class="skill-tag">Temperature-programmed desorption (TPD)</span>
+          </div>
+        </div>
+        <div class="card skill-group">
+          <h3>Analytical Techniques</h3>
+          <div class="tag-list">
+            <span class="skill-tag">Gas chromatography (GC)</span>
+            <span class="skill-tag">High-performance liquid chromatography (HPLC)</span>
+          </div>
+        </div>
+        <div class="card skill-group">
+          <h3>Experimental Research</h3>
+          <div class="tag-list">
+            <span class="skill-tag">High-pressure autoclave reactors</span>
+            <span class="skill-tag">Heterogeneous catalytic reaction studies</span>
+            <span class="skill-tag">Biomass-derived chemical conversion</span>
+          </div>
+        </div>
+        <div class="card skill-group">
+          <h3>Research Domains</h3>
+          <div class="tag-list">
+            <span class="skill-tag">Porous hybrid &amp; MOF-derived catalysts</span>
+            <span class="skill-tag">Biomass valorization</span>
+            <span class="skill-tag">Hydrogen storage (LOHCs)</span>
+            <span class="skill-tag">CO<sub>2</sub> utilization</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Publications -->
+    <section id="publications">
+      <h2 class="section-title">Research Publications</h2>
+      <div class="pub-controls">
+        <input type="text" id="pubSearch" class="pub-search" placeholder="Search by title, journal, or keyword (e.g., HMF, MOF, Pt/Al2O3)..." oninput="filterPubs()" />
+        <div class="filter-btns">
+          <button class="filter-btn active" onclick="setYearFilter('all', this)">All (7)</button>
+          <button class="filter-btn" onclick="setYearFilter('2026', this)">2026 / Under Comm.</button>
+          <button class="filter-btn" onclick="setYearFilter('2025', this)">2025</button>
+          <button class="filter-btn" onclick="setYearFilter('2024', this)">2024</button>
+        </div>
+      </div>
+
+      <div id="pubList">
+        <article class="pub-card" data-year="2026">
+          <div class="pub-meta">
+            <span class="pub-num">#1</span>
+            <span class="pub-year">2026</span>
+            <span class="pub-journal">Molecular Catalysis, 604, 116338</span>
+          </div>
+          <div class="pub-title">MOF-Derived Magnetic Manganese Oxide Hetero-Phase: A Tunable Catalyst for the Selective Air Oxidation of 5-Hydroxymethylfurfural to 2,5-Diformylfuran</div>
+          <div class="pub-authors"><strong>Sumit B. Bubanale</strong>, Bhavana B. Kulkarni, M. Ranjanagi, and Sanjeev P. Maradur</div>
+          <div class="pub-actions">
+            <button class="btn-small" onclick="copyText('Sumit B. Bubanale, Bhavana B. Kulkarni, M. Ranjanagi, and Sanjeev P. Maradur. "MOF-Derived Magnetic Manganese Oxide Hetero-Phase: A Tunable Catalyst for the Selective Air Oxidation of 5-Hydroxymethylfurfural to 2,5-Diformylfuran." Molecular Catalysis (2026), 604, 116338.', this)">Copy Citation</button>
+          </div>
+        </article>
+
+        <article class="pub-card" data-year="2026">
+          <div class="pub-meta">
+            <span class="pub-num">#2</span>
+            <span class="pub-year">Under Communication</span>
+            <span class="pub-journal">IISc Collaboration</span>
+          </div>
+          <div class="pub-title">A Dual-Function Pt/Al<sub>2</sub>O<sub>3</sub> Catalyst for Practical Hydrogen Storage in the Methylcyclohexane/Toluene System</div>
+          <div class="pub-authors">Jyothi Jangir, <strong>Sumit B. Bubanale</strong>, Arpan Chakraborty, Sanjeev P. Maradur, Abhishek Singh, and Balaji R. Jagirdar</div>
+          <div class="pub-actions">
+            <button class="btn-small" onclick="copyText('Jyothi Jangir, Sumit B. Bubanale, Arpan Chakraborty, Sanjeev P. Maradur, Abhishek Singh, and Balaji R. Jagirdar. "A Dual-Function Pt/Al2O3 Catalyst for Practical Hydrogen Storage in the Methylcyclohexane/Toluene System." (Under Communication).', this)">Copy Citation</button>
+          </div>
+        </article>
+
+        <article class="pub-card" data-year="2025">
+          <div class="pub-meta">
+            <span class="pub-num">#3</span>
+            <span class="pub-year">2025</span>
+            <span class="pub-journal">Journal of Molecular Structure, 143499</span>
+          </div>
+          <div class="pub-title">Synthesis, Structural Characterization, and DFT Study of Salen- and Salan-Based Dioxomolybdenum Complexes: Catalytic Application in Deoxydehydration Reactions</div>
+          <div class="pub-authors">Nakul, S., Bhavana B. Kulkarni, <strong>Sumit B. Bubanale</strong>, Jomon Mathew, Sanjeev P. Maradur, and Naveen V. Kulkarni</div>
+          <div class="pub-actions">
+            <button class="btn-small" onclick="copyText('Nakul, S., Bhavana B. Kulkarni, Sumit B. Bubanale, Jomon Mathew, Sanjeev P. Maradur, and Naveen V. Kulkarni. "Synthesis, Structural Characterization, and DFT Study of Salen- and Salan-Based Dioxomolybdenum Complexes: Catalytic Application in Deoxydehydration Reactions." Journal of Molecular Structure (2025): 143499.', this)">Copy Citation</button>
+          </div>
+        </article>
+
+        <article class="pub-card" data-year="2025">
+          <div class="pub-meta">
+            <span class="pub-num">#4</span>
+            <span class="pub-year">2025</span>
+            <span class="pub-journal">ACS Applied Nano Materials</span>
+          </div>
+          <div class="pub-title">Mechanically Transformed ZIF-67 Phases as Catalytically Active Nanomaterials for Ammonia Borane Hydrolysis</div>
+          <div class="pub-authors">Krishnaveni, Valle, Kiran Vankayala, Apoorva M. Pai, Jyothika Singampalli, Eligapu Ramu, Sanapala Vamsi, Sanjeev P. Maradur, <strong>Sumit B. Bubanale</strong>, and Suresh Babu Kalidindi</div>
+          <div class="pub-actions">
+            <button class="btn-small" onclick="copyText('Krishnaveni, Valle, Kiran Vankayala, Apoorva M. Pai, Jyothika Singampalli, Eligapu Ramu, Sanapala Vamsi, Sanjeev P. Maradur, Sumit B. Bubanale, and Suresh Babu Kalidindi. "Mechanically Transformed ZIF-67 Phases as Catalytically Active Nanomaterials for Ammonia Borane Hydrolysis." ACS Applied Nano Materials (2025).', this)">Copy Citation</button>
+          </div>
+        </article>
+
+        <article class="pub-card" data-year="2025">
+          <div class="pub-meta">
+            <span class="pub-num">#5</span>
+            <span class="pub-year">2025</span>
+            <span class="pub-journal">Chemical Papers, 1–10</span>
+          </div>
+          <div class="pub-title">Facile preparation of g-C<sub>3</sub>N<sub>4</sub>/ZnO S-scheme heterojunction for photocatalysis: insights from the DFT studies and radical scavenging experiments</div>
+          <div class="pub-authors">Prathibha, C. P., Srinivas Mallapur, Sumanjali Kota, B. M. Rajesh, <strong>Sumit B. Bubanale</strong>, Sanjeev P. Maradur, R. Shyamala, and S. Girish Kumar</div>
+          <div class="pub-actions">
+            <button class="btn-small" onclick="copyText('Prathibha, C. P., Srinivas Mallapur, Sumanjali Kota, B. M. Rajesh, Sumit B. Bubanale, Sanjeev P. Maradur, R. Shyamala, and S. Girish Kumar. "Facile preparation of g-C3N4/ZnO S-scheme heterojunction for photocatalysis: insights from the DFT studies and radical scavenging experiments." Chemical Papers (2025): 1-10.', this)">Copy Citation</button>
+          </div>
+        </article>
+
+        <article class="pub-card" data-year="2024">
+          <div class="pub-meta">
+            <span class="pub-num">#6</span>
+            <span class="pub-year">2024</span>
+            <span class="pub-journal">Reaction Kinetics, Mechanisms and Catalysis, 1–16</span>
+          </div>
+          <div class="pub-title">Synthesis of tetrahydrobenzo[b]pyran derivatives using a novel zirconia supported sodium hexamolybdochromate(III) catalyst</div>
+          <div class="pub-authors">Kadam, Pallavi, <strong>Sumit Bubanale</strong>, Sandip Sabale, Sanjeev Maradur, and Amit Supale</div>
+          <div class="pub-actions">
+            <button class="btn-small" onclick="copyText('Kadam, Pallavi, Sumit Bubanale, Sandip Sabale, Sanjeev Maradur, and Amit Supale. "Synthesis of tetrahydrobenzo[b]pyran derivatives using a novel zirconia supported sodium hexamolybdochromate(III) catalyst." Reaction Kinetics, Mechanisms and Catalysis (2024): 1-16.', this)">Copy Citation</button>
+          </div>
+        </article>
+
+        <article class="pub-card" data-year="2024">
+          <div class="pub-meta">
+            <span class="pub-num">#7</span>
+            <span class="pub-year">2024</span>
+            <span class="pub-journal">ACS Applied Nano Materials, 7(20), 23416–23422</span>
+          </div>
+          <div class="pub-title">Catalytic Gas-Driven Exfoliation of Sulfonic Acid-Linked Covalent Organic Framework Nanostructures for Hydrogen Sensing</div>
+          <div class="pub-authors">Krishnaveni, Valle, Marilyn Esclance D Mello, Nany Thokala, Alekhya Bonda, Vinay Kumar Sriramadasu, Swamy Akkenapally, <strong>Sumit B. Bubanale</strong>, Keloth Basavaiah, Santanu Bhattacharyya, and Suresh Babu Kalidindi</div>
+          <div class="pub-actions">
+            <button class="btn-small" onclick="copyText('Krishnaveni, Valle, Marilyn Esclance D Mello, Nany Thokala, Alekhya Bonda, Vinay Kumar Sriramadasu, Swamy Akkenapally, Sumit B. Bubanale, Keloth Basavaiah, Santanu Bhattacharyya, and Suresh Babu Kalidindi. "Catalytic Gas-Driven Exfoliation of Sulfonic Acid-Linked Covalent Organic Framework Nanostructures for Hydrogen Sensing." ACS Applied Nano Materials 7, no. 20 (2024): 23416-23422.', this)">Copy Citation</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Conferences & Fellowships -->
+    <section id="conferences">
+      <h2 class="section-title">Conferences, Workshops &amp; Fellowships</h2>
+
+      <div class="card">
+        <div class="item-header">
+          <div class="item-title">Chemistry, Structure and Dynamics of Molecules and Materials (CSDMM 2026)</div>
+          <span class="item-date">25–27 June 2026</span>
+        </div>
+        <div class="item-org">Indian Institute of Science (IISc), Bengaluru, India</div>
+        <p style="font-size:0.94rem;">Presented a research poster and discussed research findings with conference participants.</p>
+      </div>
+
+      <div class="card">
+        <div class="item-header">
+          <div class="item-title">Bruker India FTIR (VERTEX NEO) User Meeting 2025</div>
+          <span class="item-date">17 December 2025</span>
+        </div>
+        <div class="item-org">India</div>
+        <p style="font-size:0.94rem;">Attended a technical user meeting focused on advanced FTIR spectroscopy techniques and research applications.</p>
+      </div>
+
+      <div class="card">
+        <div class="item-header">
+          <div class="item-title">Workshop on Powder X-Ray Diffraction: Material Characterization (PXRD-MC)</div>
+          <span class="item-date">21–22 November 2025</span>
+        </div>
+        <div class="item-org">Prayoga Campus, Bengaluru, India</div>
+        <p style="font-size:0.94rem;">Participated in a specialized workshop on powder X-ray diffraction and materials characterization.</p>
+      </div>
+
+      <div class="card">
+        <div class="item-header">
+          <div class="item-title">National Conference on Chemical Sciences for a Sustainable Tomorrow</div>
+          <span class="item-date">19–20 February 2025</span>
+        </div>
+        <div class="item-org">Department of Chemistry, St. Joseph's University, Bengaluru, India</div>
+        <p style="font-size:0.94rem;">Delivered an oral presentation titled <em>"Selective Oxidation of 5-Hydroxymethylfurfural (HMF) to 2,5-Diformylfuran (DFF)."</em></p>
+      </div>
+
+      <div class="card">
+        <div class="item-header">
+          <div class="item-title">Fellowships &amp; Awards</div>
+          <span class="item-date">2024 – 2027</span>
+        </div>
+        <ul>
+          <li><strong>Institutional Research Fellowship</strong> — Manipal Academy of Higher Education (MAHE) / PPISR</li>
+          <li><strong>Project Fellow</strong> — Industry-Sponsored Research Project (Sulzer) at PPISR</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- References -->
+    <section id="references">
+      <h2 class="section-title">Academic References</h2>
+      <div class="ref-grid">
+        <div class="card">
+          <div class="item-title">Dr. Sanjeev P. Maradur</div>
+          <div class="item-org">Associate Professor &amp; Head, Materials Science and Catalysis Division<br />Poornaprajna Institute of Scientific Research, Bengaluru-562164</div>
+          <p style="font-size:0.9rem;">Email: <a href="mailto:sanjeevpm@gmail.com">sanjeevpm@gmail.com</a>, <a href="mailto:sanjeevpm@ppisr.res.in">sanjeevpm@ppisr.res.in</a></p>
+          <p style="font-size:0.9rem;">Phone: +91 96206 30690</p>
+        </div>
+        <div class="card">
+          <div class="item-title">Dr. Anand B. Halgeri</div>
+          <div class="item-org">Former Director, Poornaprajna Institute of Scientific Research, Bengaluru<br />Former Head of R&amp;D &amp; VP, IPCL &amp; Reliance Industries Ltd., Baroda<br /><em>Recognized among the world's top 5% scientists (2025, Global Scientific Ranking USA)</em></div>
+          <p style="font-size:0.9rem;">Email: <a href="mailto:abhalgeri@gmail.com">abhalgeri@gmail.com</a></p>
+          <p style="font-size:0.9rem;">Mobile: +91 90080 26887</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Sumit B. Bubanale &middot; Poornaprajna Institute of Scientific Research (PPISR) &amp; MAHE</p>
+  </footer>
+
+  <script>
+    let currentYear = 'all';
+
+    function setYearFilter(year, btn) {
+      currentYear = year;
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      filterPubs();
+    }
+
+    function filterPubs() {
+      const query = document.getElementById('pubSearch').value.toLowerCase();
+      document.querySelectorAll('.pub-card').forEach(card => {
+        const yearMatch = currentYear === 'all' || card.dataset.year === currentYear;
+        const textMatch = card.innerText.toLowerCase().includes(query);
+        card.style.display = (yearMatch && textMatch) ? 'block' : 'none';
+      });
+    }
+
+    function copyText(text, btn) {
+      navigator.clipboard.writeText(text).then(() => {
+        const original = btn.innerText;
+        btn.innerText = 'Copied!';
+        setTimeout(() => { btn.innerText = original; }, 1600);
+      });
+    }
+  </script>
+</body>
+</html>
